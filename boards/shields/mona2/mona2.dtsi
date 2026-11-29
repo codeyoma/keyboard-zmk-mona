@@ -83,12 +83,12 @@
         >;
     };
 
-    // Wheel (EC11 encoder) on the left half, pins as in the official firmware; enabled in
-    // mona2_l.overlay. The right half has none.
+    // The left half enables the EC11 encoder in mona2_l.overlay.
+    // Phase order makes clockwise rotation increment the sensor.
     left_encoder: encoder_left {
         compatible = "alps,ec11";
-        a-gpios = <&xiao_d 5 (GPIO_ACTIVE_HIGH | GPIO_PULL_UP)>;
-        b-gpios = <&xiao_d 0 (GPIO_ACTIVE_HIGH | GPIO_PULL_UP)>;
+        a-gpios = <&xiao_d 0 (GPIO_ACTIVE_HIGH | GPIO_PULL_UP)>;
+        b-gpios = <&xiao_d 5 (GPIO_ACTIVE_HIGH | GPIO_PULL_UP)>;
         steps = <96>;
         status = "disabled";
     };
