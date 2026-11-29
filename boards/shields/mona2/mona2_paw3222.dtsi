@@ -32,8 +32,7 @@
         reg = <0>;
         spi-max-frequency = <2000000>;
         irq-gpios = <&gpio0 2 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>;
-        // Sensor resolution, 608-4826 in steps of 38. The fastest speed level (trackball_input.dtsi)
-        // uses it as is; keep it equal to sensor-cpi there.
+        // Keep the sensor resolution equal to sensor-cpi in trackball_input.dtsi.
         res-cpi = <2400>;
     };
 };
