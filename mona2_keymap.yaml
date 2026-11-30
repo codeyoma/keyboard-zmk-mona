@@ -52,8 +52,8 @@ layers:
       type: trans
     - t: ▽
       type: trans
-    - LSHFT
     - Mouse
+    - LSHFT
     - Lower
     - Raise
     - SPACE
@@ -113,8 +113,8 @@ layers:
       type: trans
     - t: ▽
       type: trans
-    - LSHFT
     - Mouse
+    - LSHFT
     - Lower
     - Raise
     - SPACE
@@ -335,8 +335,8 @@ layers:
       type: trans
     - t: ▽
       type: trans
-    - ''
     - type: held
+    - ''
     - t: ▽
       type: trans
     - Raise
@@ -504,9 +504,9 @@ layers:
       type: trans
     - t: ▽
       type: trans
+    - type: held
     - t: ▽
       type: trans
-    - type: held
     - t: ▽
       type: trans
     - t: ▽

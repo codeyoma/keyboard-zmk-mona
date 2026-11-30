@@ -22,7 +22,7 @@
 		│ 21  22  23  24  25 │26 27 │ 28  29  30  31  32 │
 		│ 33  34  35  36  37 │38 39 │ 40              41 │
 		╰────────────────────╯      ╰────────────────────╯
-		Thumb keys, as on the Charybdis: 36 Shift, 37 Mouse, 38 Lower (left), 39 Raise, 40 Space (right).
+		Thumb keys, as on the Charybdis: 36 Mouse, 37 Shift, 38 Lower (left), 39 Raise, 40 Space (right).
 
 		As on the Charybdis QMK keymap, every combo works on the base layers and Lower only:
 		ZMK checks a combo's layers against the highest active layer, so Raise, Adjust and Mouse

@@ -14,7 +14,7 @@
 	XXXXXXXX        XXXXXXXX        XXXXXXXX        XXXXXXXX        XXXXXXXX                                            XXXXXXXX        XXXXXXXX        XXXXXXXX        XXXXXXXX        XXXXXXXX
 	&kp LCTRL       &kp LGUI        &kp LALT        &kp LSHFT       &mouse_speed MS_NORMAL                  ________        &mkp MB4        &mkp LCLK       &mkp RCLK       &mkp MCLK       &mkp MB5
 	&mo SNIPE       XXXXXXXX        &tog SCROLL     &mo SCROLL      &mouse_speed MS_SNIPE ________            ________        XXXXXXXX        XXXXXXXX        XXXXXXXX        XXXXXXXX        XXXXXXXX
-	________        ________        ________        XXXXXXXX        ________        ________            &mo RAISE       XXXXXXXX        ________
+	________        ________        ________        ________        XXXXXXXX        ________            &mo RAISE       XXXXXXXX        ________
 		>;
 	};
   };
